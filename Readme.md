@@ -1,1 +1,1 @@
-Ahora tengo que subirlo a mi propio repositorio. 
+Como pasos para este metodo: Para este metodo haremos un git clone del repositorio de Damian. Modificaremos el texto y lo subiremos a nuestro propio repositorio.
